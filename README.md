@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CEAB850202MDFLYT02
+CEAB850202MDFLYT02
